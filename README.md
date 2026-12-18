@@ -1,0 +1,24 @@
+# Corte y Cuento
+
+Mi portafolio de videos hechos con inteligencia artificial. Soy Andrea Rivera, de Medellín, y hago videos verticales para marcas, negocios y eventos: la idea, el guion, los personajes, las escenas, la edición y la música.
+
+La página está aquí: https://ariveraandrea1-ctrl.github.io/andrea-rivera-corte-y-cuento/
+
+## Qué hay en la página
+
+- Un video para una clienta real: la promoción de una fiesta de Happy en Club Oráculo.
+- Seis conceptos para distintos tipos de negocio (música, una app, moda, turismo, restaurante y belleza), con marcas ficticias.
+- Un caso de estudio por video, con el reto, la idea, lo que resolví en el camino y, cuando hay, imágenes de antes y después.
+- Cómo trabajo, el contenido que hago para TikTok y un formulario de contacto.
+
+## Cómo está hecha
+
+Es una página estática en HTML, CSS y JavaScript, publicada con GitHub Pages. Los videos están comprimidos para que carguen rápido y solo se descargan cuando alguien les da play.
+
+```
+index.html      contenido de la página
+styles.css      estilos
+script.js       pausa los otros videos cuando uno empieza y envía el formulario
+assets/videos   videos y portadas
+assets/casos    imágenes de antes y después
+```
