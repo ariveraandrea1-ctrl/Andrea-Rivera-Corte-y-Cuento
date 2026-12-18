@@ -2,7 +2,7 @@
 
 Mi portafolio de videos hechos con inteligencia artificial. Soy Andrea Rivera, de Medellín, y hago videos verticales para marcas, negocios y eventos: la idea, el guion, los personajes, las escenas, la edición y la música.
 
-La página está aquí: https://ariveraandrea1-ctrl.github.io/andrea-rivera-corte-y-cuento/
+La página está aquí: https://ariveraandrea1-ctrl.github.io/Andrea-Rivera-Corte-y-Cuento/
 
 ## Qué hay en la página
 
