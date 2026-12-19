@@ -1,3 +1,15 @@
+// Los enlaces del menú bajan a cada sección sin dejar el #seccion en la dirección,
+// así el link que se copia y se comparte siempre abre la página desde el inicio.
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    const target = document.querySelector(link.getAttribute('href'));
+    if (!target) return;
+    event.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth' });
+    history.replaceState(null, '', location.pathname + location.search);
+  });
+});
+
 // Si se reproduce un video, pausa los demás
 const videos = document.querySelectorAll('.player video');
 videos.forEach((video) => {
