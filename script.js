@@ -60,11 +60,11 @@ if (form) {
     })
       .then((response) => {
         if (response.ok) {
-          statusMessage.textContent = '¡Gracias! Tu mensaje fue enviado correctamente, te responderé pronto.';
+          statusMessage.textContent = '¡Gracias! Tu mensaje fue enviado correctamente, Andrea te responderá pronto.';
           statusMessage.className = 'form-status success';
           form.reset();
         } else {
-          statusMessage.textContent = 'Hubo un problema al enviar tu mensaje. Intenta de nuevo o escríbeme directamente por correo.';
+          statusMessage.textContent = 'Hubo un problema al enviar tu mensaje. Intenta de nuevo en un momento.';
           statusMessage.className = 'form-status error';
         }
       })

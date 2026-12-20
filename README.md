@@ -1,6 +1,6 @@
 # Corte y Cuento
 
-Mi portafolio de videos hechos con inteligencia artificial. Soy Andrea Rivera, de Medellín, y hago videos verticales para marcas, negocios y eventos: la idea, el guion, los personajes, las escenas, la edición y la música.
+Mi portafolio de videos hechos con inteligencia artificial. Soy Andrea Rivera, de Medellín, y hago videos personalizados para marcas, negocios y eventos: la idea, el guion, los personajes, las escenas, la edición y la música.
 
 La página está aquí: https://ariveraandrea1-ctrl.github.io/Andrea-Rivera-Corte-y-Cuento/
 
@@ -8,8 +8,8 @@ La página está aquí: https://ariveraandrea1-ctrl.github.io/Andrea-Rivera-Cort
 
 - Un video para una clienta real: la promoción de una fiesta de Happy en Club Oráculo.
 - Seis conceptos para distintos tipos de negocio (música, una app, moda, turismo, restaurante y belleza), con marcas ficticias.
-- Un caso de estudio por video, con el reto, la idea, lo que resolví en el camino y, cuando hay, imágenes de antes y después.
-- Cómo trabajo, el contenido que hago para TikTok y un formulario de contacto.
+- Un caso de estudio por video, con el objetivo del cliente, la idea y un antes y después con el porqué del cambio.
+- El proceso de trabajo, el contenido que hago para TikTok (con el enlace a mi guía en Hotmart) y un formulario de contacto.
 
 ## Cómo está hecha
 
